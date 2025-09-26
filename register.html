@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Mission 3A</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="index.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-yellow-50">
+    <nav class=" nav bg-white flex justify-between py-3 px-6 lg:px-40 border border-gray-100 shadow">
+            <div class="logoLogin p-4 w-38 h-11 lg:w-59 lg:h-14">
+                <img src="img/logovideobelajar.png" alt="">
+            </div>
+    </nav>
+
+    <div class="container flex items-center justify-center lg:min-w-screen py-7 px-5 lg:py-10 lg:px-30 lg:gap-9">
+        <div class="card space-y-6 p-5 lg:p-9 lg:w-128 mx-auto bg-white shadow-lg rounded-lg border border-gray-100 shadow">
+            <div>
+                <h1 class="flex justify-center  text-2xl lg:text:4xl font-bold">Pendaftaran Akun</h1>
+                <h3 class="flex justify-center text-sm lg:text-sm">Yuk, daftarkan akunmu sekarang juga!</h3>
+            </div>
+            <div class="form-container">
+                <form class="">
+                    <label for="name" class="block text-base">Nama Lengkap <span class="text-red-500">*</span></label>
+                    <input id="text" type="text" class="border border-gray-300 rounded p-2 w-full focus:outline-none focus:ring-2 focus:ring-blue-500"/>
+                    
+                    <label for="phone" class="block text-base">Nomor HP <span class="text-red-500">*</span></label>
+                    <div class="flex items-center w-full">    
+                        <div class="relative inline-block text-left">
+                    <input type="checkbox" id="dropdown-toggle" class="peer hidden">
+
+                    <label for="dropdown-toggle" class="inline-flex items-center px-4 py-2 text-sm font-medium text-gray-700 bg-white border border-gray-300 rounded-md shadow-sm cursor-pointer hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <img src="https://flagcdn.com/id.svg" alt="Bendera Indonesia" class="w-5 h-4 mr-2">
+                        <span>+62</span>
+                        <svg class="-mr-1 ml-2 h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 011.414 1.414l-4 4a1 1 01-1.414 0l-4-4a1 1 010-1.414z" clip-rule="evenodd" /></svg>
+                    </label>
+
+                    <div class="hidden peer-checked:block absolute w-full rounded shadow-lg">
+                        <div class="py-1 h-10" role="menu">
+                            <a href="#" class="flex items-center px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 hover:text-gray-900" role="menuitem">
+                                <img src="https://flagcdn.com/id.svg" alt="Bendera Indonesia" class="w-5 h-4 mr-2">
+                                <span>+62 Indonesia</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                        
+                        <input id="phone" type="tel" class="border border-gray-300 rounded p-2 focus:outline-none focus:ring-2 focus:ring-blue-500 w-full"/>
+                    </div>
+
+                    <div class="lg:hidden">
+                        <label for="jenisKelamin" class="block text-base">Jenis Kelamin</label>
+                        <select name="jenisKelamin" id=""class="pl-1 border border-gray-300 w-full h-11 rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <option value="">pilih salah satu</option>
+                            <option value="wanita">Wanita</option>
+                            <option value="lakiLaki">Laki Laki</option>
+                        </select>
+                    </div>
+
+                    <label for="email" class="block text-base">E-Mail <span class="text-red-500">*</span></label>
+                    <input id="email" type="email" class="border border-gray-300 rounded p-2 w-full focus:outline-none focus:ring-2 focus:ring-blue-500"/>
+                    
+                    <div class="mb-4">
+                        <label for="password" class="block text-sm font-medium text-gray-700 mb-1">
+                            Kata Sandi <span class="text-red-500">*</span>
+                        </label>
+                        <div class="relative">
+                            <input id="password" type="password" class="border border-gray-300 rounded p-2 w-full pr-10 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-200" />
+                            <button type="button" onclick="togglePasswordVisibility('password')" class="absolute inset-y-0 right-0 pr-3 flex items-center text-gray-500 hover:text-gray-700 transition-colors duration-200">
+                                <i id="password-toggle-icon" class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="confirm-password" class="block text-sm font-medium text-gray-700 mb-1">
+                            Konfirmasi Kata Sandi <span class="text-red-500">*</span>
+                        </label>
+                        <div class="relative">
+                            <input id="confirm-password" type="password" class="border border-gray-300 rounded p-2 w-full pr-10 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-200" />
+                            <button type="button" onclick="togglePasswordVisibility('confirm-password')" class="absolute inset-y-0 right-0 pr-3 flex items-center text-gray-500 hover:text-gray-700 transition-colors duration-200">
+                                <i id="confirm-password-toggle-icon" class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-end">
+                        <button class="hover:border-b">lupa password?</button>
+                    </div>
+                    <button class="w-full my-3 py-1 text-sm bg-green-500 text-white  rounded hover:bg-green-700">Daftar</button>
+
+                    <button class="w-full py-1 text-sm bg-green-200 text-green-500  rounded  hover:bg-green-400">Masuk</button>
+
+                    <div class="relative flex items-center mt-3">
+                        <hr class="flex grow border-t">
+                        <span class="flex shrink mx-2">atau</span>
+                        <hr class="flex grow border-t">
+                    </div>
+
+                    <button class="flex justify-center items-center w-full border border-gray-300 p-2 bg-white-200 my-3 text-black  rounded w-full hover:bg-blue-200"><img src="img/Google-logo.png" alt="google" class="w-7"> Masuk dengan Google</button>
+
+                </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
